@@ -1,0 +1,9 @@
+<h2>Registered Users</h2>
+
+<ul>
+  <li *ngFor="let user of userService.getUsers()"
+      (click)="deleteUser(user.username)"
+      [class.short-password]="user.password.length < 5">
+    {{ user.username }}
+  </li>
+</ul>
